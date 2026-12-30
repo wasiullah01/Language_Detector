@@ -4,6 +4,8 @@ A polished Streamlit app that detects the language of submitted text using a
 machine-learning model. Paste or type a sentence, and the app displays the
 recognized language name and its ISO language code.
 
+language_detector.pkl file is more than 1.5 GB so you can download from: https://huggingface.co/Wasiullah79/Language_Detector
+
 ## Preview
 
 ![Language Detector app showing a detected Urdu sentence](Screenshot.png)
